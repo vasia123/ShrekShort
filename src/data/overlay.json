@@ -1,0 +1,432 @@
+{
+  "_comment": "Ручная куратура поверх авто-данных вики. Правь свободно — fetch-wiki это не перезапишет. id соответствуют раздампленным со скрапера. Мёржится через npm run build:data.",
+  "characters": {
+    "shrek-character": {
+      "name": { "ru": "Шрэк", "en": "Shrek" },
+      "aliases": ["Огр", "Ужасный огр"],
+      "species": "Огр",
+      "role": "protagonist",
+      "faction": "Болото",
+      "films": ["shrek1", "shrek2", "shrek3", "shrek4", "puss1"],
+      "facts": [
+        "Главный герой франшизы — огр-отшельник, живущий на болоте.",
+        "Любит одиночество, грязевые ванны и сравнивает себя с луком: «у огров есть слои».",
+        "Влюбляется в принцессу Фиону и женится на ней, обзаводясь тремя огрятами."
+      ]
+    },
+    "fiona": {
+      "name": { "ru": "Принцесса Фиона", "en": "Princess Fiona" },
+      "aliases": ["Фиона"],
+      "species": "Огр / человек",
+      "role": "protagonist",
+      "faction": "Болото",
+      "films": ["shrek1", "shrek2", "shrek3", "shrek4"],
+      "facts": [
+        "Принцесса Тридевятого королевства, дочь короля Гарольда и королевы Лиллиан.",
+        "Из-за проклятия днём была человеком, а ночью — огром; после поцелуя истинной любви навсегда осталась огром.",
+        "Владеет боевыми искусствами и не боится постоять за себя."
+      ]
+    },
+    "donkey": {
+      "name": { "ru": "Осёл", "en": "Donkey" },
+      "aliases": ["Ослик"],
+      "species": "Говорящий осёл",
+      "role": "protagonist",
+      "faction": "Болото",
+      "films": ["shrek1", "shrek2", "shrek3", "shrek4", "puss1"],
+      "facts": [
+        "Болтливый лучший друг Шрэка, познакомились при бегстве от стражи лорда Фаркуада.",
+        "Влюбляется в Дракониху и становится отцом гибридов — дракоослят.",
+        "Обожает вафли и не умолкает ни на минуту."
+      ]
+    },
+    "puss-in-boots": {
+      "name": { "ru": "Кот в сапогах", "en": "Puss in Boots" },
+      "aliases": ["Кот", "Пушистый убийца"],
+      "species": "Кот",
+      "role": "protagonist",
+      "faction": "Мир Кота в сапогах",
+      "films": ["shrek2", "shrek3", "shrek4", "puss1", "puss2"],
+      "facts": [
+        "Нанят Крёстной феей убить Шрэка, но переходит на его сторону и становится верным спутником.",
+        "Обезоруживает врагов огромными «глазами котёнка».",
+        "Получил собственные фильмы; в «Последнем желании» тратит 8 из 9 жизней и боится смерти."
+      ]
+    },
+    "dragon": {
+      "name": { "ru": "Дракониха", "en": "Dragon" },
+      "aliases": ["Дракон"],
+      "species": "Дракон",
+      "role": "ally",
+      "faction": "Болото",
+      "films": ["shrek1", "shrek2", "shrek3", "shrek4"],
+      "facts": [
+        "Охраняла башню, где была заточена Фиона, в замке в лаве.",
+        "Влюбляется в Осла и позже становится матерью дракоослят.",
+        "Не раз спасает друзей, появляясь в решающий момент."
+      ]
+    },
+    "dronkeys": {
+      "name": { "ru": "Дракоослята", "en": "Dronkeys" },
+      "species": "Гибрид дракона и осла",
+      "role": "minor",
+      "faction": "Болото",
+      "films": ["shrek3", "shrek4"],
+      "facts": ["Шестеро детёнышей Осла и Драконихи — крылатые полосатые малыши."]
+    },
+    "lord-farquaad": {
+      "name": { "ru": "Лорд Фаркуад", "en": "Lord Farquaad" },
+      "species": "Человек",
+      "role": "villain",
+      "faction": "Дюлок",
+      "films": ["shrek1", "shrek4"],
+      "facts": [
+        "Тщеславный низкорослый правитель Дюлока — главный злодей первого фильма.",
+        "Изгнал сказочных существ на болото Шрэка и хотел жениться на Фионе, чтобы стать королём.",
+        "В финале был съеден Драконихой."
+      ]
+    },
+    "fairy-godmother": {
+      "name": { "ru": "Крёстная фея", "en": "Fairy Godmother" },
+      "species": "Фея",
+      "role": "villain",
+      "faction": "Тридевятое королевство",
+      "films": ["shrek2"],
+      "facts": [
+        "Главная злодейка «Шрэка 2» — владелица фабрики волшебных зелий.",
+        "Мать Прекрасного принца; хотела выдать Фиону за сына и захватить трон.",
+        "Шантажировала короля Гарольда его прошлым."
+      ]
+    },
+    "prince-charming": {
+      "name": { "ru": "Прекрасный принц", "en": "Prince Charming" },
+      "species": "Человек",
+      "role": "villain",
+      "faction": "Тридевятое королевство",
+      "films": ["shrek2", "shrek3"],
+      "facts": [
+        "Самовлюблённый сын Крёстной феи, считавший, что Фиона предназначена ему.",
+        "В «Шрэке Третьем» собирает армию сказочных злодеев, чтобы захватить королевство."
+      ]
+    },
+    "king-harold": {
+      "name": { "ru": "Король Гарольд", "en": "King Harold" },
+      "species": "Человек / лягушка",
+      "role": "ally",
+      "faction": "Тридевятое королевство",
+      "films": ["shrek2", "shrek3", "shrek4"],
+      "facts": [
+        "Отец Фионы, король Тридевятого королевства.",
+        "На самом деле был заколдованной лягушкой — сделка с Крёстной феей ради человеческого облика.",
+        "Перед смертью примиряется со Шрэком."
+      ]
+    },
+    "queen-lillian": {
+      "name": { "ru": "Королева Лиллиан", "en": "Queen Lillian" },
+      "species": "Человек",
+      "role": "ally",
+      "faction": "Тридевятое королевство",
+      "films": ["shrek2", "shrek3", "shrek4"],
+      "facts": ["Мать Фионы, мудрая королева; в «Шрэке Третьем» умеет прошибать стены головой."]
+    },
+    "rumpelstiltskin": {
+      "name": { "ru": "Румпельштильцхен", "en": "Rumpelstiltskin" },
+      "aliases": ["Румпель"],
+      "species": "Человек",
+      "role": "villain",
+      "faction": "Злодеи",
+      "films": ["shrek4"],
+      "facts": [
+        "Главный злодей «Шрэк навсегда» — мастер коварных контрактов.",
+        "Обманом заставил Шрэка подписать сделку и переписал реальность, став королём.",
+        "Командует армией ведьм и ездит на гигантском гусе."
+      ]
+    },
+    "gingerbread-man": {
+      "name": { "ru": "Пряничный человечек", "en": "Gingerbread Man" },
+      "aliases": ["Джинжи", "Пряня"],
+      "species": "Пряник",
+      "role": "ally",
+      "faction": "Сказочные существа",
+      "films": ["shrek1", "shrek2", "shrek3", "shrek4"],
+      "facts": [
+        "Сначала пленник Фаркуада («Не трогай мои конфетки-пуговки!»), затем друг Шрэка.",
+        "В «Шрэке 2» оживляет гигантского Пряника-голема Мондошавана."
+      ]
+    },
+    "pinocchio": {
+      "name": { "ru": "Пиноккио", "en": "Pinocchio" },
+      "species": "Деревянная кукла",
+      "role": "ally",
+      "faction": "Сказочные существа",
+      "films": ["shrek1", "shrek2", "shrek3", "shrek4"],
+      "facts": ["Деревянный мальчик, чей нос растёт от лжи; один из друзей Шрэка со второго фильма."]
+    },
+    "three-little-pigs": {
+      "name": { "ru": "Три поросёнка", "en": "Three Little Pigs" },
+      "species": "Поросята",
+      "role": "ally",
+      "faction": "Сказочные существа",
+      "films": ["shrek1", "shrek2", "shrek3", "shrek4"],
+      "facts": ["Трое поросят с немецким акцентом из друзей Шрэка."]
+    },
+    "big-bad-wolf": {
+      "name": { "ru": "Серый волк", "en": "Big Bad Wolf" },
+      "aliases": ["Волк в чепце"],
+      "species": "Волк",
+      "role": "ally",
+      "faction": "Сказочные существа",
+      "films": ["shrek1", "shrek2", "shrek3"],
+      "facts": ["Волк из «Красной Шапочки», носит бабушкин чепец; живёт у Шрэка."]
+    },
+    "magic-mirror": {
+      "name": { "ru": "Волшебное зеркало", "en": "Magic Mirror" },
+      "species": "Артефакт",
+      "role": "minor",
+      "faction": "Дюлок",
+      "films": ["shrek1", "shrek2"],
+      "facts": ["Зеркало Фаркуада, показавшее ему трёх принцесс на выбор в стиле телешоу."]
+    },
+    "thelonious": {
+      "name": { "ru": "Телониус", "en": "Thelonious" },
+      "species": "Человек",
+      "role": "minor",
+      "faction": "Дюлок",
+      "films": ["shrek1"],
+      "facts": ["Палач-прислужник Фаркуада в чёрном капюшоне."]
+    },
+    "monsieur-hood": {
+      "name": { "ru": "Мсье Худ (Робин Гуд)", "en": "Monsieur Hood" },
+      "species": "Человек",
+      "role": "minor",
+      "faction": "Сказочные существа",
+      "films": ["shrek1"],
+      "facts": ["Пародия на Робин Гуда; пытался «спасти» Фиону, но был ею избита."]
+    },
+    "doris": {
+      "name": { "ru": "Дорис", "en": "Doris" },
+      "species": "Человек",
+      "role": "ally",
+      "faction": "Сказочные существа",
+      "films": ["shrek2", "shrek3", "shrek4"],
+      "facts": ["Уродливая сводная сестра из «Золушки», барменша «Отравленного яблока» и подруга Фионы."]
+    },
+    "captain-hook": {
+      "name": { "ru": "Капитан Крюк", "en": "Captain Hook" },
+      "species": "Человек",
+      "role": "villain",
+      "faction": "Злодеи",
+      "films": ["shrek2", "shrek3"],
+      "facts": ["Пиратский капитан с крюком вместо руки; приспешник Прекрасного принца."]
+    },
+    "arthur-pendragon": {
+      "name": { "ru": "Артур (Арти)", "en": "Artie" },
+      "aliases": ["Арти", "Артур Пендрагон"],
+      "species": "Человек",
+      "role": "ally",
+      "faction": "Камелот",
+      "films": ["shrek3"],
+      "facts": [
+        "Робкий школьник-неудачник, дальний родственник и наследник трона Тридевятого королевства.",
+        "Шрэк находит его, чтобы не становиться королём самому; в финале Арти становится королём."
+      ]
+    },
+    "merlin": {
+      "name": { "ru": "Мерлин", "en": "Merlin" },
+      "species": "Волшебник",
+      "role": "minor",
+      "faction": "Камелот",
+      "films": ["shrek3"],
+      "facts": ["Чудаковатый отставной учитель магии из школы Арти; помогает нестабильными заклинаниями."]
+    },
+    "snow-white": {
+      "name": { "ru": "Белоснежка", "en": "Snow White" },
+      "species": "Человек",
+      "role": "ally",
+      "faction": "Тридевятое королевство",
+      "films": ["shrek1", "shrek3", "shrek4"],
+      "facts": ["Подруга Фионы; в «Шрэке Третьем» призывает лесных зверей и командует гномами."]
+    },
+    "cinderella": {
+      "name": { "ru": "Золушка", "en": "Cinderella" },
+      "species": "Человек",
+      "role": "ally",
+      "faction": "Тридевятое королевство",
+      "films": ["shrek3", "shrek4"],
+      "facts": ["Подруга Фионы; метко швыряет туфельку, как бумеранг."]
+    },
+    "sleeping-beauty": {
+      "name": { "ru": "Спящая красавица", "en": "Sleeping Beauty" },
+      "species": "Человек",
+      "role": "ally",
+      "faction": "Тридевятое королевство",
+      "films": ["shrek2", "shrek3", "shrek4"],
+      "facts": ["Подруга Фионы, постоянно засыпающая в самый неподходящий момент — своё оружие-нарколепсия."]
+    },
+    "muffin-man": {
+      "name": { "ru": "Кекс-мастер (Пекарь с Друри-Лейн)", "en": "Muffin Man" },
+      "species": "Человек",
+      "role": "cameo",
+      "faction": "Прочие",
+      "films": ["shrek2"],
+      "facts": ["Легендарный пекарь, чьё имя знает каждый; испёк гигантского Пряника Мондошавана."]
+    },
+    "kitty-softpaws": {
+      "name": { "ru": "Киса Мягколапка", "en": "Kitty Softpaws" },
+      "species": "Кошка",
+      "role": "ally",
+      "faction": "Мир Кота в сапогах",
+      "films": ["puss1", "puss2"],
+      "facts": [
+        "Ловкая кошка-воровка, любовный интерес Кота в сапогах.",
+        "Умеет обчищать карманы лапками без когтей."
+      ]
+    },
+    "humpty-dumpty": {
+      "name": { "ru": "Шалтай-Болтай", "en": "Humpty Dumpty" },
+      "aliases": ["Шалтай Александр Болтай"],
+      "species": "Яйцо",
+      "role": "villain",
+      "faction": "Мир Кота в сапогах",
+      "films": ["puss1"],
+      "facts": [
+        "Друг детства Кота из приюта, разбитое яйцо-изобретатель.",
+        "Предаёт Кота ради золотых яиц, но в финале жертвует собой."
+      ]
+    },
+    "perrito": {
+      "name": { "ru": "Перрито", "en": "Perrito" },
+      "species": "Собака",
+      "role": "ally",
+      "faction": "Мир Кота в сапогах",
+      "films": ["puss2"],
+      "facts": [
+        "Наивный добрый пёсик в свитере, маскирующийся под кота-терапевта.",
+        "Своей безмятежностью помогает Коту побороть страх смерти."
+      ]
+    },
+    "death": {
+      "name": { "ru": "Смерть", "en": "Death" },
+      "aliases": ["Волк"],
+      "species": "Волк / олицетворение Смерти",
+      "role": "villain",
+      "faction": "Мир Кота в сапогах",
+      "films": ["puss2"],
+      "facts": [
+        "Пугающий волк со свистом и серпами — сама Смерть, пришедшая за последней жизнью Кота.",
+        "Один из самых зловещих антагонистов франшизы; в финале отступает, зауважав Кота."
+      ]
+    },
+    "big-jack-horner": {
+      "name": { "ru": "Большой Джек Хорнер", "en": "\"Big\" Jack Horner" },
+      "species": "Человек",
+      "role": "villain",
+      "faction": "Мир Кота в сапогах",
+      "films": ["puss2"],
+      "facts": [
+        "Владелец пирожковой империи и коллекционер волшебных предметов.",
+        "Гоняется за Звездой желаний; начисто лишён совести (в буквальном смысле съел свою совесть-сверчка)."
+      ]
+    },
+    "goldilocks": {
+      "name": { "ru": "Златовласка", "en": "Goldilocks" },
+      "species": "Человек",
+      "role": "ally",
+      "faction": "Мир Кота в сапогах",
+      "films": ["puss2"],
+      "facts": [
+        "Атаманша «преступной семьи медведей», приёмная дочь трёх медведей.",
+        "Хочет загадать желание об «идеальной семье», но понимает, что она у неё уже есть."
+      ]
+    },
+    "baby-bear": {
+      "name": { "ru": "Медвежонок", "en": "Baby Bear" },
+      "species": "Медведь",
+      "role": "minor",
+      "faction": "Мир Кота в сапогах",
+      "films": ["puss2"],
+      "facts": ["Младший из преступной семьи медведей, приёмный брат Златовласки."]
+    },
+    "mama-bear": {
+      "name": { "ru": "Мама-медведица", "en": "Mama Bear" },
+      "species": "Медведь",
+      "role": "minor",
+      "faction": "Мир Кота в сапогах",
+      "films": ["puss2"],
+      "facts": ["Глава семьи медведей, приёмная мать Златовласки."]
+    },
+    "papa-bear": {
+      "name": { "ru": "Папа-медведь", "en": "Papa Bear" },
+      "species": "Медведь",
+      "role": "minor",
+      "faction": "Мир Кота в сапогах",
+      "films": ["puss2"],
+      "facts": ["Крупнейший из семьи медведей, приёмный отец Златовласки."]
+    }
+  },
+  "relationships": [
+    { "source": "shrek-character", "target": "fiona", "type": "romance", "label": "Муж и жена", "films": ["shrek1", "shrek2", "shrek3", "shrek4"] },
+    { "source": "shrek-character", "target": "donkey", "type": "friend", "label": "Лучшие друзья", "films": ["shrek1", "shrek2", "shrek3", "shrek4"] },
+    { "source": "shrek-character", "target": "puss-in-boots", "type": "friend", "label": "Боевые товарищи", "films": ["shrek2", "shrek3", "shrek4"] },
+    { "source": "shrek-character", "target": "lord-farquaad", "type": "enemy", "label": "Заклятые враги", "films": ["shrek1"] },
+    { "source": "shrek-character", "target": "rumpelstiltskin", "type": "enemy", "label": "Роковая сделка", "films": ["shrek4"] },
+    { "source": "shrek-character", "target": "prince-charming", "type": "enemy", "label": "Противники", "films": ["shrek2", "shrek3"] },
+    { "source": "shrek-character", "target": "arthur-pendragon", "type": "ally", "label": "Нашёл наследника", "films": ["shrek3"] },
+    { "source": "donkey", "target": "dragon", "type": "romance", "label": "Влюблённая пара", "films": ["shrek1", "shrek2", "shrek3", "shrek4"] },
+    { "source": "donkey", "target": "dronkeys", "type": "family", "label": "Отец дракоослят", "films": ["shrek3", "shrek4"] },
+    { "source": "dragon", "target": "dronkeys", "type": "family", "label": "Мать дракоослят", "films": ["shrek3", "shrek4"] },
+    { "source": "fiona", "target": "king-harold", "type": "family", "label": "Отец и дочь", "films": ["shrek2", "shrek3"] },
+    { "source": "fiona", "target": "queen-lillian", "type": "family", "label": "Мать и дочь", "films": ["shrek2", "shrek3", "shrek4"] },
+    { "source": "king-harold", "target": "queen-lillian", "type": "romance", "label": "Супруги", "films": ["shrek2", "shrek3"] },
+    { "source": "fairy-godmother", "target": "prince-charming", "type": "family", "label": "Мать и сын", "films": ["shrek2", "shrek3"] },
+    { "source": "fairy-godmother", "target": "king-harold", "type": "enemy", "label": "Шантаж", "films": ["shrek2"] },
+    { "source": "fairy-godmother", "target": "shrek-character", "type": "enemy", "label": "Пыталась разлучить со Шрэком", "films": ["shrek2"] },
+    { "source": "prince-charming", "target": "fiona", "type": "rival", "label": "Навязанный жених", "films": ["shrek2", "shrek3"] },
+    { "source": "prince-charming", "target": "captain-hook", "type": "ally", "label": "Приспешник", "films": ["shrek3"] },
+    { "source": "lord-farquaad", "target": "thelonious", "type": "ally", "label": "Палач на службе", "films": ["shrek1"] },
+    { "source": "lord-farquaad", "target": "magic-mirror", "type": "ally", "label": "Советник поневоле", "films": ["shrek1"] },
+    { "source": "lord-farquaad", "target": "dragon", "type": "enemy", "label": "Съеден Драконихой", "films": ["shrek1"] },
+    { "source": "arthur-pendragon", "target": "merlin", "type": "ally", "label": "Ученик и наставник", "films": ["shrek3"] },
+    { "source": "fiona", "target": "snow-white", "type": "friend", "label": "Подруги", "films": ["shrek3"] },
+    { "source": "fiona", "target": "cinderella", "type": "friend", "label": "Подруги", "films": ["shrek3"] },
+    { "source": "fiona", "target": "sleeping-beauty", "type": "friend", "label": "Подруги", "films": ["shrek3"] },
+    { "source": "fiona", "target": "doris", "type": "friend", "label": "Подруги", "films": ["shrek2", "shrek3"] },
+    { "source": "shrek-character", "target": "gingerbread-man", "type": "friend", "label": "Друзья", "films": ["shrek2", "shrek3", "shrek4"] },
+    { "source": "shrek-character", "target": "pinocchio", "type": "friend", "label": "Друзья", "films": ["shrek2", "shrek3", "shrek4"] },
+    { "source": "shrek-character", "target": "three-little-pigs", "type": "friend", "label": "Живут у Шрэка", "films": ["shrek2", "shrek3"] },
+    { "source": "shrek-character", "target": "big-bad-wolf", "type": "friend", "label": "Живёт у Шрэка", "films": ["shrek1", "shrek2"] },
+    { "source": "gingerbread-man", "target": "muffin-man", "type": "ally", "label": "Создан пекарем", "films": ["shrek2"] },
+    { "source": "puss-in-boots", "target": "kitty-softpaws", "type": "romance", "label": "Возлюбленные", "films": ["puss1", "puss2"] },
+    { "source": "puss-in-boots", "target": "humpty-dumpty", "type": "friend", "label": "Друзья детства", "films": ["puss1"] },
+    { "source": "puss-in-boots", "target": "perrito", "type": "friend", "label": "Верный спутник", "films": ["puss2"] },
+    { "source": "puss-in-boots", "target": "death", "type": "enemy", "label": "Охотник за последней жизнью", "films": ["puss2"] },
+    { "source": "puss-in-boots", "target": "big-jack-horner", "type": "enemy", "label": "Гонка за Звездой желаний", "films": ["puss2"] },
+    { "source": "puss-in-boots", "target": "goldilocks", "type": "rival", "label": "Соперники за желание", "films": ["puss2"] },
+    { "source": "goldilocks", "target": "baby-bear", "type": "family", "label": "Приёмная семья", "films": ["puss2"] },
+    { "source": "goldilocks", "target": "mama-bear", "type": "family", "label": "Приёмная мать", "films": ["puss2"] },
+    { "source": "goldilocks", "target": "papa-bear", "type": "family", "label": "Приёмный отец", "films": ["puss2"] }
+  ],
+  "scenes": [
+    { "id": "swamp-invasion", "title": "Нашествие сказочных существ на болото", "location": "Болото Шрэка", "film": "shrek1", "characters": ["shrek-character", "gingerbread-man", "three-little-pigs", "big-bad-wolf", "magic-mirror"], "description": "Изгнанные лордом Фаркуадом сказочные существа заполоняют болото Шрэка, что запускает всю историю." },
+    { "id": "dragon-keep", "title": "Спасение Фионы из замка с драконом", "location": "Замок в лаве", "film": "shrek1", "characters": ["shrek-character", "donkey", "dragon", "fiona"], "description": "Шрэк и Осёл вызволяют Фиону; Осёл заговаривает Дракониху, и та в него влюбляется." },
+    { "id": "duloc-arena", "title": "Турнир в Дюлоке", "location": "Дюлок", "film": "shrek1", "characters": ["shrek-character", "donkey", "lord-farquaad"], "description": "Фаркуад устраивает бой, чтобы выбрать «чемпиона», который добудет ему принцессу." },
+    { "id": "poison-apple", "title": "Сговор в таверне «Отравленное яблоко»", "location": "Таверна «Отравленное яблоко»", "film": "shrek2", "characters": ["fairy-godmother", "prince-charming", "captain-hook", "puss-in-boots"], "description": "Логово злодеев, где Крёстная фея и Принц строят козни; здесь же нанимают Кота в сапогах." },
+    { "id": "ffa-dinner", "title": "Королевский ужин в Тридевятом королевстве", "location": "Замок Тридевятого королевства", "film": "shrek2", "characters": ["shrek-character", "fiona", "king-harold", "queen-lillian"], "description": "Знакомство Шрэка с родителями Фионы оборачивается скандалом за столом." },
+    { "id": "potion-factory", "title": "Фабрика зелий Крёстной феи", "location": "Фабрика зелий", "film": "shrek2", "characters": ["shrek-character", "donkey", "puss-in-boots", "fairy-godmother"], "description": "Друзья проникают на фабрику за зельем «Долго и счастливо»." },
+    { "id": "worcestershire", "title": "Школа Ворчестершир", "location": "Камелот / школа", "film": "shrek3", "characters": ["shrek-character", "donkey", "puss-in-boots", "arthur-pendragon", "merlin"], "description": "Шрэк находит Арти — застенчивого наследника трона — в средневековой школе." },
+    { "id": "rumpel-contract", "title": "Контракт с Румпельштильцхеном", "location": "Карета Румпеля", "film": "shrek4", "characters": ["shrek-character", "rumpelstiltskin"], "description": "Шрэк подписывает сделку, стирающую день его рождения и переписывающую реальность." },
+    { "id": "wishing-star-trail", "title": "Тропа к Звезде желаний", "location": "Тёмный лес", "film": "puss2", "characters": ["puss-in-boots", "kitty-softpaws", "perrito", "goldilocks", "big-jack-horner", "death"], "description": "Несколько отрядов наперегонки идут по карте к падшей Звезде, исполняющей одно желание." }
+  ],
+  "quotes": {
+    "q-onions": { "text": "Огры — как лук. У лука есть слои, и у огров есть слои.", "character": "shrek-character", "film": "shrek1" },
+    "q-swamp": { "text": "Что вы делаете в моём болоте?!", "character": "shrek-character", "film": "shrek1" },
+    "q-waffles": { "text": "А утром я делаю вафли!", "character": "donkey", "film": "shrek1" },
+    "q-parfait": { "text": "Все обожают парфе!", "character": "donkey", "film": "shrek2" },
+    "q-buttons": { "text": "Не трогай мои конфетки-пуговки!", "character": "gingerbread-man", "film": "shrek1" },
+    "q-sacrifice": { "text": "Возможно, кто-то из вас погибнет. Но это жертва, на которую я готов пойти.", "character": "lord-farquaad", "film": "shrek1" },
+    "q-fear-me": { "text": "Бойтесь меня, если осмелитесь!", "character": "puss-in-boots", "film": "shrek2" },
+    "q-happily": { "text": "И жили они долго и счастливо…", "character": "fairy-godmother", "film": "shrek2" },
+    "q-death": { "text": "Ты так долго убегал от меня… а я ведь всё это время был рядом.", "character": "death", "film": "puss2" },
+    "q-pies": { "text": "Это все мои пирожки!", "character": "big-jack-horner", "film": "puss2" }
+  }
+}

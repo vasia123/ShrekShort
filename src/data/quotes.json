@@ -1,0 +1,52 @@
+{
+  "q-onions": {
+    "text": "Огры — как лук. У лука есть слои, и у огров есть слои.",
+    "character": "shrek-character",
+    "film": "shrek1"
+  },
+  "q-swamp": {
+    "text": "Что вы делаете в моём болоте?!",
+    "character": "shrek-character",
+    "film": "shrek1"
+  },
+  "q-waffles": {
+    "text": "А утром я делаю вафли!",
+    "character": "donkey",
+    "film": "shrek1"
+  },
+  "q-parfait": {
+    "text": "Все обожают парфе!",
+    "character": "donkey",
+    "film": "shrek2"
+  },
+  "q-buttons": {
+    "text": "Не трогай мои конфетки-пуговки!",
+    "character": "gingerbread-man",
+    "film": "shrek1"
+  },
+  "q-sacrifice": {
+    "text": "Возможно, кто-то из вас погибнет. Но это жертва, на которую я готов пойти.",
+    "character": "lord-farquaad",
+    "film": "shrek1"
+  },
+  "q-fear-me": {
+    "text": "Бойтесь меня, если осмелитесь!",
+    "character": "puss-in-boots",
+    "film": "shrek2"
+  },
+  "q-happily": {
+    "text": "И жили они долго и счастливо…",
+    "character": "fairy-godmother",
+    "film": "shrek2"
+  },
+  "q-death": {
+    "text": "Ты так долго убегал от меня… а я ведь всё это время был рядом.",
+    "character": "death",
+    "film": "puss2"
+  },
+  "q-pies": {
+    "text": "Это все мои пирожки!",
+    "character": "big-jack-horner",
+    "film": "puss2"
+  }
+}

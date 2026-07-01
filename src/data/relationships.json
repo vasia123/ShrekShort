@@ -1,0 +1,390 @@
+[
+  {
+    "source": "shrek-character",
+    "target": "fiona",
+    "type": "romance",
+    "label": "Муж и жена",
+    "films": [
+      "shrek1",
+      "shrek2",
+      "shrek3",
+      "shrek4"
+    ]
+  },
+  {
+    "source": "shrek-character",
+    "target": "donkey",
+    "type": "friend",
+    "label": "Лучшие друзья",
+    "films": [
+      "shrek1",
+      "shrek2",
+      "shrek3",
+      "shrek4"
+    ]
+  },
+  {
+    "source": "shrek-character",
+    "target": "puss-in-boots",
+    "type": "friend",
+    "label": "Боевые товарищи",
+    "films": [
+      "shrek2",
+      "shrek3",
+      "shrek4"
+    ]
+  },
+  {
+    "source": "shrek-character",
+    "target": "lord-farquaad",
+    "type": "enemy",
+    "label": "Заклятые враги",
+    "films": [
+      "shrek1"
+    ]
+  },
+  {
+    "source": "shrek-character",
+    "target": "rumpelstiltskin",
+    "type": "enemy",
+    "label": "Роковая сделка",
+    "films": [
+      "shrek4"
+    ]
+  },
+  {
+    "source": "shrek-character",
+    "target": "prince-charming",
+    "type": "enemy",
+    "label": "Противники",
+    "films": [
+      "shrek2",
+      "shrek3"
+    ]
+  },
+  {
+    "source": "shrek-character",
+    "target": "arthur-pendragon",
+    "type": "ally",
+    "label": "Нашёл наследника",
+    "films": [
+      "shrek3"
+    ]
+  },
+  {
+    "source": "donkey",
+    "target": "dragon",
+    "type": "romance",
+    "label": "Влюблённая пара",
+    "films": [
+      "shrek1",
+      "shrek2",
+      "shrek3",
+      "shrek4"
+    ]
+  },
+  {
+    "source": "donkey",
+    "target": "dronkeys",
+    "type": "family",
+    "label": "Отец дракоослят",
+    "films": [
+      "shrek3",
+      "shrek4"
+    ]
+  },
+  {
+    "source": "dragon",
+    "target": "dronkeys",
+    "type": "family",
+    "label": "Мать дракоослят",
+    "films": [
+      "shrek3",
+      "shrek4"
+    ]
+  },
+  {
+    "source": "fiona",
+    "target": "king-harold",
+    "type": "family",
+    "label": "Отец и дочь",
+    "films": [
+      "shrek2",
+      "shrek3"
+    ]
+  },
+  {
+    "source": "fiona",
+    "target": "queen-lillian",
+    "type": "family",
+    "label": "Мать и дочь",
+    "films": [
+      "shrek2",
+      "shrek3",
+      "shrek4"
+    ]
+  },
+  {
+    "source": "king-harold",
+    "target": "queen-lillian",
+    "type": "romance",
+    "label": "Супруги",
+    "films": [
+      "shrek2",
+      "shrek3"
+    ]
+  },
+  {
+    "source": "fairy-godmother",
+    "target": "prince-charming",
+    "type": "family",
+    "label": "Мать и сын",
+    "films": [
+      "shrek2",
+      "shrek3"
+    ]
+  },
+  {
+    "source": "fairy-godmother",
+    "target": "king-harold",
+    "type": "enemy",
+    "label": "Шантаж",
+    "films": [
+      "shrek2"
+    ]
+  },
+  {
+    "source": "fairy-godmother",
+    "target": "shrek-character",
+    "type": "enemy",
+    "label": "Пыталась разлучить со Шрэком",
+    "films": [
+      "shrek2"
+    ]
+  },
+  {
+    "source": "prince-charming",
+    "target": "fiona",
+    "type": "rival",
+    "label": "Навязанный жених",
+    "films": [
+      "shrek2",
+      "shrek3"
+    ]
+  },
+  {
+    "source": "prince-charming",
+    "target": "captain-hook",
+    "type": "ally",
+    "label": "Приспешник",
+    "films": [
+      "shrek3"
+    ]
+  },
+  {
+    "source": "lord-farquaad",
+    "target": "thelonious",
+    "type": "ally",
+    "label": "Палач на службе",
+    "films": [
+      "shrek1"
+    ]
+  },
+  {
+    "source": "lord-farquaad",
+    "target": "magic-mirror",
+    "type": "ally",
+    "label": "Советник поневоле",
+    "films": [
+      "shrek1"
+    ]
+  },
+  {
+    "source": "lord-farquaad",
+    "target": "dragon",
+    "type": "enemy",
+    "label": "Съеден Драконихой",
+    "films": [
+      "shrek1"
+    ]
+  },
+  {
+    "source": "arthur-pendragon",
+    "target": "merlin",
+    "type": "ally",
+    "label": "Ученик и наставник",
+    "films": [
+      "shrek3"
+    ]
+  },
+  {
+    "source": "fiona",
+    "target": "snow-white",
+    "type": "friend",
+    "label": "Подруги",
+    "films": [
+      "shrek3"
+    ]
+  },
+  {
+    "source": "fiona",
+    "target": "cinderella",
+    "type": "friend",
+    "label": "Подруги",
+    "films": [
+      "shrek3"
+    ]
+  },
+  {
+    "source": "fiona",
+    "target": "sleeping-beauty",
+    "type": "friend",
+    "label": "Подруги",
+    "films": [
+      "shrek3"
+    ]
+  },
+  {
+    "source": "fiona",
+    "target": "doris",
+    "type": "friend",
+    "label": "Подруги",
+    "films": [
+      "shrek2",
+      "shrek3"
+    ]
+  },
+  {
+    "source": "shrek-character",
+    "target": "gingerbread-man",
+    "type": "friend",
+    "label": "Друзья",
+    "films": [
+      "shrek2",
+      "shrek3",
+      "shrek4"
+    ]
+  },
+  {
+    "source": "shrek-character",
+    "target": "pinocchio",
+    "type": "friend",
+    "label": "Друзья",
+    "films": [
+      "shrek2",
+      "shrek3",
+      "shrek4"
+    ]
+  },
+  {
+    "source": "shrek-character",
+    "target": "three-little-pigs",
+    "type": "friend",
+    "label": "Живут у Шрэка",
+    "films": [
+      "shrek2",
+      "shrek3"
+    ]
+  },
+  {
+    "source": "shrek-character",
+    "target": "big-bad-wolf",
+    "type": "friend",
+    "label": "Живёт у Шрэка",
+    "films": [
+      "shrek1",
+      "shrek2"
+    ]
+  },
+  {
+    "source": "gingerbread-man",
+    "target": "muffin-man",
+    "type": "ally",
+    "label": "Создан пекарем",
+    "films": [
+      "shrek2"
+    ]
+  },
+  {
+    "source": "puss-in-boots",
+    "target": "kitty-softpaws",
+    "type": "romance",
+    "label": "Возлюбленные",
+    "films": [
+      "puss1",
+      "puss2"
+    ]
+  },
+  {
+    "source": "puss-in-boots",
+    "target": "humpty-dumpty",
+    "type": "friend",
+    "label": "Друзья детства",
+    "films": [
+      "puss1"
+    ]
+  },
+  {
+    "source": "puss-in-boots",
+    "target": "perrito",
+    "type": "friend",
+    "label": "Верный спутник",
+    "films": [
+      "puss2"
+    ]
+  },
+  {
+    "source": "puss-in-boots",
+    "target": "death",
+    "type": "enemy",
+    "label": "Охотник за последней жизнью",
+    "films": [
+      "puss2"
+    ]
+  },
+  {
+    "source": "puss-in-boots",
+    "target": "big-jack-horner",
+    "type": "enemy",
+    "label": "Гонка за Звездой желаний",
+    "films": [
+      "puss2"
+    ]
+  },
+  {
+    "source": "puss-in-boots",
+    "target": "goldilocks",
+    "type": "rival",
+    "label": "Соперники за желание",
+    "films": [
+      "puss2"
+    ]
+  },
+  {
+    "source": "goldilocks",
+    "target": "baby-bear",
+    "type": "family",
+    "label": "Приёмная семья",
+    "films": [
+      "puss2"
+    ]
+  },
+  {
+    "source": "goldilocks",
+    "target": "mama-bear",
+    "type": "family",
+    "label": "Приёмная мать",
+    "films": [
+      "puss2"
+    ]
+  },
+  {
+    "source": "goldilocks",
+    "target": "papa-bear",
+    "type": "family",
+    "label": "Приёмный отец",
+    "films": [
+      "puss2"
+    ]
+  }
+]
