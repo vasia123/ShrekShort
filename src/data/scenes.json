@@ -1,0 +1,120 @@
+[
+  {
+    "id": "swamp-invasion",
+    "title": "Нашествие сказочных существ на болото",
+    "location": "Болото Шрэка",
+    "film": "shrek1",
+    "characters": [
+      "shrek-character",
+      "gingerbread-man",
+      "three-little-pigs",
+      "big-bad-wolf",
+      "magic-mirror"
+    ],
+    "description": "Изгнанные лордом Фаркуадом сказочные существа заполоняют болото Шрэка, что запускает всю историю."
+  },
+  {
+    "id": "dragon-keep",
+    "title": "Спасение Фионы из замка с драконом",
+    "location": "Замок в лаве",
+    "film": "shrek1",
+    "characters": [
+      "shrek-character",
+      "donkey",
+      "dragon",
+      "fiona"
+    ],
+    "description": "Шрэк и Осёл вызволяют Фиону; Осёл заговаривает Дракониху, и та в него влюбляется."
+  },
+  {
+    "id": "duloc-arena",
+    "title": "Турнир в Дюлоке",
+    "location": "Дюлок",
+    "film": "shrek1",
+    "characters": [
+      "shrek-character",
+      "donkey",
+      "lord-farquaad"
+    ],
+    "description": "Фаркуад устраивает бой, чтобы выбрать «чемпиона», который добудет ему принцессу."
+  },
+  {
+    "id": "poison-apple",
+    "title": "Сговор в таверне «Отравленное яблоко»",
+    "location": "Таверна «Отравленное яблоко»",
+    "film": "shrek2",
+    "characters": [
+      "fairy-godmother",
+      "prince-charming",
+      "captain-hook",
+      "puss-in-boots"
+    ],
+    "description": "Логово злодеев, где Крёстная фея и Принц строят козни; здесь же нанимают Кота в сапогах."
+  },
+  {
+    "id": "ffa-dinner",
+    "title": "Королевский ужин в Тридевятом королевстве",
+    "location": "Замок Тридевятого королевства",
+    "film": "shrek2",
+    "characters": [
+      "shrek-character",
+      "fiona",
+      "king-harold",
+      "queen-lillian"
+    ],
+    "description": "Знакомство Шрэка с родителями Фионы оборачивается скандалом за столом."
+  },
+  {
+    "id": "potion-factory",
+    "title": "Фабрика зелий Крёстной феи",
+    "location": "Фабрика зелий",
+    "film": "shrek2",
+    "characters": [
+      "shrek-character",
+      "donkey",
+      "puss-in-boots",
+      "fairy-godmother"
+    ],
+    "description": "Друзья проникают на фабрику за зельем «Долго и счастливо»."
+  },
+  {
+    "id": "worcestershire",
+    "title": "Школа Ворчестершир",
+    "location": "Камелот / школа",
+    "film": "shrek3",
+    "characters": [
+      "shrek-character",
+      "donkey",
+      "puss-in-boots",
+      "arthur-pendragon",
+      "merlin"
+    ],
+    "description": "Шрэк находит Арти — застенчивого наследника трона — в средневековой школе."
+  },
+  {
+    "id": "rumpel-contract",
+    "title": "Контракт с Румпельштильцхеном",
+    "location": "Карета Румпеля",
+    "film": "shrek4",
+    "characters": [
+      "shrek-character",
+      "rumpelstiltskin"
+    ],
+    "description": "Шрэк подписывает сделку, стирающую день его рождения и переписывающую реальность."
+  },
+  {
+    "id": "wishing-star-trail",
+    "title": "Тропа к Звезде желаний",
+    "location": "Тёмный лес",
+    "film": "puss2",
+    "characters": [
+      "puss-in-boots",
+      "kitty-softpaws",
+      "perrito",
+      "goldilocks",
+      "big-jack-horner",
+      "death"
+    ],
+    "description": "Несколько отрядов наперегонки идут по карте к падшей Звезде, исполняющей одно желание."
+  }
+]
